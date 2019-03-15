@@ -181,7 +181,7 @@ Invoice app frontend is a react app. So install the latest npm and react.js on t
 
 ![Customer's vendor invoices](https://github.com/oracle/db-sharding/blob/master/static-assets/Invoice-app-customer-invoices.png)
 
-## App Invoice Sequence Diagram
+## Invoice App Sequence Diagram
 
 
 ![Invoice App Sequence diagram](https://github.com/oracle/db-sharding/blob/master/static-assets/Invoice-App-sequence-workflow.png)
