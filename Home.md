@@ -57,7 +57,7 @@ As the swim lanes mappings from shardName to swimLane details are defined by the
 * [SDB Mid Tier Routing Services](https://github.com/oracle/db-sharding/wiki/SDB-Mid-Tier-Routing-Services) :  Refer this article to install and consume SDB Mid-Tier routing services.
 
 
-* SDB Mid-tier routing services on docker stack and swarm : Refer this article to install and consume SDB Mid-tier routing services at scale. 
+* [SDB Mid-tier routing services on docker stack and swarm](https://github.com/oracle/db-sharding/wiki/SDB-Mid-Tier-Routing-Demo-App) : Refer this article to install and consume SDB Mid-tier routing services at scale. 
 
 
-* SDB Mid-Tier Routing Demo App : Refer this article to install a demo application (Invoice Application) that uses Mid-Tier Routing as part of its application architecture.
+* [SDB Mid-Tier Routing Demo App](https://github.com/oracle/db-sharding/wiki/SDB-Mid-Tier-Routing-Demo-App) : Refer this article to install a demo application (Invoice Application) that uses Mid-Tier Routing as part of its application architecture.
