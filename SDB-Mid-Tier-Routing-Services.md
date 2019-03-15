@@ -258,13 +258,11 @@ _Content type header_
 
 2. **Fields of the request body**  : 
 
-      shardName → a valid shardName retrieved from the [Retrieve shard details for a shard key REST API] . 
-      (https://github.com/oracle/db-sharding/wiki/SDB-Mid-Tier-Routing-Services#2-retrieve-shard-details-for-a- 
-       shard-key). 
-      swimLaneName → corresponding swim lane name (user defined specific to the application).
-      swimLaneURL → swim lane url (user defined specific to the application) which may be an FQDN or IP for 
-                    example an application load balancer or a gateway or a data API endpoint or an web / app
-                    server address amongst others.
+       shardName → a valid shardName retrieved from the Retrieve shard details for a shard key REST API. 
+       swimLaneName → corresponding swim lane name (user defined specific to the application).
+       swimLaneURL → swim lane url (user defined specific to the application) which may be an FQDN or IP for 
+                     example an application load balancer or a gateway or a data API endpoint or an web / app
+                     server address amongst others.
 
 _Swim lane association request body example_
 
@@ -329,13 +327,11 @@ _Content type header_
   
 2. **Fields of the request body**  : 
 
-      shardName → a valid shardName retrieved from the [Retrieve shard details for a shard key REST API]
-      (https://github.com/oracle/db-sharding/wiki/SDB-Mid-Tier-Routing-Services#2-retrieve-shard-details-for-a-
-       shard-key). 
-      swimLaneName → corresponding swim lane name (user defined specific to the application).
-      swimLaneURL → swim lane url (user defined specific to the application) which may be an FQDN or IP for 
-                    example an application load balancer or a gateway or a data API endpoint or an web / app
-                    server address amongst others.
+        shardName → a valid shardName retrieved from the Retrieve shard details for a shard key REST API.
+        swimLaneName → corresponding swim lane name (user defined specific to the application).
+        swimLaneURL →  swim lane url (user defined specific to the application) which may be an FQDN or IP for 
+                       example an application load balancer or a gateway or a data API endpoint or an web / app
+                       server address amongst others.
 
 _Swim lane association request body example_
 
