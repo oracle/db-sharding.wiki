@@ -1,4 +1,4 @@
-# Welcome to the db-sharding wiki!
+# Welcome to the Sharded Database wiki
 
 
 ## Sharded Database Mid-Tier Routing
