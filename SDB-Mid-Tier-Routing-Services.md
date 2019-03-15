@@ -1,4 +1,4 @@
-## Steps to install & access SDB Mid Tier Routing (MTR) services via Docker 
+## Steps to install & access Mid Tier Routing services via Docker 
 
 
 1. Install Docker if not already installed on the target machine using instructions at : https://docs.docker.com/install/
