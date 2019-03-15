@@ -54,7 +54,7 @@ The shardNames and swimLane information retrieved by the Mid-Tier routing servic
 
 As the swim lanes mappings from shardName to swimLane details are defined by the application administrator and is application domain dependent, for shard replicas, including Master-Master setups like GoldenGate bi-directional replication and Primary-Standby setups like DataGuard based replicas, we recommend using the swim lane name for all shard replicas (list of shard names resolved from a shard key), as this will be easy to manage and provides for transparent switchovers of swimlanes during disaster recovery scenarios including Site-Wide, same data center (HA Pairs),  as well as zonal and regional disaster recovery scenarios.   
 
-* SDB Mid Tier Routing Services :  Refer this article to install and consume SDB Mid-Tier routing services.
+* [SDB Mid Tier Routing Services](https://github.com/oracle/db-sharding/wiki/SDB-Mid-Tier-Routing-Services) :  Refer this article to install and consume SDB Mid-Tier routing services.
 
 
 * SDB Mid-tier routing services on docker stack and swarm : Refer this article to install and consume SDB Mid-tier routing services at scale. 
