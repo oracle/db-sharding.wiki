@@ -27,9 +27,9 @@ A tomcat container serving the following :
 
 ###  Running SDB Mid-Tier Routing services in a Docker Container
 
-## To pull & run SDB Mid-Tier routing docker image use the docker run command as follows 
+##### To pull & run SDB Mid-Tier routing docker image use the docker run command as follows 
 
-    `docker run --name <container name> \
+    docker run --name <container name> \
      -p <host port>:8080 
      -e CATALOG_USERNAME='<username>' \
      -e CATALOG_PASSWD='<password>' \
@@ -38,7 +38,7 @@ A tomcat container serving the following :
      -e SWIM_LANE_CACHE_HOST='<cache host> (default : '')' \
      -e SWIM_LANE_CACHE_PORT='<cache port> (default : '')' \
      -e SWIM_LANE_CACHE_TYPE='<local | redis>' \
-     oraclesharding/oracle-sdb-mid-tier-routing-services:latest`
+     oraclesharding/oracle-sdb-mid-tier-routing-services:latest
 
      Parameters:
 
@@ -54,6 +54,8 @@ A tomcat container serving the following :
                                local refers to an in-built cache within the container. 
                                REDIS refers to an external REDIS server instance. 
 
+Once the MTR docker container has been started, you can make REST API calls to Mid-Tier routing services.
+
 * Local in-memory cache mode
 
 In this mode, the cache is local and in-memory. So if the container goes down the swim lane details are lost. So the swim lane mappings needs to be established again. 
@@ -63,7 +65,7 @@ This mode is recommended if the number of shards or the swim lane mappings aren'
 
 Local mode example : 
 
-    `docker run --rm --name oracle-sdb-mtr-latest \
+    docker run --rm --name oracle-sdb-mtr-latest \
     -p 8080:8080 \
     -e CATALOG_USERNAME='app_schema' \ 
     -e CATALOG_PASSWD='app_schema' \
@@ -72,7 +74,7 @@ Local mode example :
     -e SWIM_LANE_CACHE_HOST='' \
     -e SWIM_LANE_CACHE_PORT='' \
     -e SWIM_LANE_CACHE_TYPE='local' \
-     oraclesharding/oracle-sdb-mid-tier-routing-services:latest`
+     oraclesharding/oracle-sdb-mid-tier-routing-services:latest
 
 * External REDIS cache mode  
 
@@ -82,7 +84,7 @@ This mode is recommended if the number of shards or the swim lane mappings are l
 
 REDIS mode example : 
 
-    `docker run --rm --name oracle-sdb-mtr-latest \
+    docker run --rm --name oracle-sdb-mtr-latest \
     -p 8080:8080 \
     -e CATALOG_USERNAME='app_schema' \ 
     -e CATALOG_PASSWD='app_schema' \
@@ -91,7 +93,7 @@ REDIS mode example :
     -e SWIM_LANE_CACHE_HOST='192.168.0.2' \
     -e SWIM_LANE_CACHE_PORT='6379' \
     -e SWIM_LANE_CACHE_TYPE='redis' \
-     oraclesharding/oracle-sdb-mid-tier-routing-services:latest`
+     oraclesharding/oracle-sdb-mid-tier-routing-services:latest
 
 ## SDB Mid-Tier Routing services REST API documentation
 
@@ -226,4 +228,46 @@ _Order of shard keys example_
     ]
 
 **Note**  : If there are multiple shard names returned, then there is a replication setup for a shard, wherein one is the primary and the other a standby in the case of a active / passive setup (Example : Dataguard) or both can be the masters in a active-active setup (Example : Goldengate).
+
+### 3. Associate shard name with a swim lane
+
+**Note** : The onus of associating a shard name with a swim lane is on the application administrator / owner / privileged user. The swim lane naming and the details of the swim lane such as swimLane URL, must be added by the application admin, as using just the shard name as swim lane name may not be meaningful in the application domain.
+
+**API reference**  :  https://documenter.getpostman.com/view/754319/RznJmG4U#6456ac2d-fc6a-53ae-dade-6b60e7663b37
+
+**_CURL for API_**
+
+     curl --location --request POST "http://localhost:8080/sdb-mid-tier-routing-services/swimLane" \
+          --header "Content-Type: application/vnd.oracle.sdb.mtr.swimlane.v1+json" \
+          --data "{
+                     \"shardName\":\"mpositec\",
+                     \"swimLaneName\":\"small-swimlane-1\",
+                     \"swimLaneURL\": \"http://localhost:10000/api/invoice/\"
+                  }"
+
+**Description** :  Given a shardName retrieved from the Retrieve shard details for a shard key REST API, its corresponding swim lane name (user defined specific to the application) and swim lane url (user defined specific to the application), the REST API responds with a 200 OK for a successful association. On failure expect 4XX or 5XX HTTP error codes to indicate failure in association. 
+
+There are two aspects to this REST API :
+
+1. **Content Type** : The client invoking this REST API must include the following content type in its header :  
+
+_Content type header_
+
+    application/vnd.oracle.sdb.mtr.swimlane.v1+json
+
+2. **Fields of the request body**  : 
+
+      shardName → a valid shardName retrieved from the Retrieve shard details for a shard key REST API. 
+      swimLaneName → corresponding swim lane name (user defined specific to the application).
+      swimLaneURL → swim lane url (user defined specific to the application) which may be an FQDN or IP for 
+                    example an application load balancer or a gateway or a data API endpoint or an web / app
+                    server address amongst others.
+
+_Swim lane association request body example_
+
+     {
+        "shardName":"mpositec",
+        "swimLaneName":"small-swimlane-1",
+        "swimLaneURL": "http://localhost:10000/api/invoice/"
+     }
 
