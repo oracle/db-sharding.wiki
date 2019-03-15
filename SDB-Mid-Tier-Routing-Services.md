@@ -369,3 +369,6 @@ _Path parameter_
 
      http://localhost:8080/sdb-mid-tier-routing-services/swimLane/{swimLaneName}
 
+## Complete API Collection
+
+https://documenter.getpostman.com/view/754319/RznJmG4U 
