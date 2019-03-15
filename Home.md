@@ -1,6 +1,6 @@
 # Welcome to the db-sharding wiki!
 
-# Sharded database Mid-Tier routing tool
+# Sharded database Mid-Tier Routing Services
 
 
 ## Introduction
