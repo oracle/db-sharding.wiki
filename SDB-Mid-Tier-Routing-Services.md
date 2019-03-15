@@ -10,12 +10,12 @@
 
 ### SDB Mid-Tier Routing (MTR) Docker image
 
-The Mid-Tier routing (MTR) docker image can be found at https://hub.docker.com/r/oraclesharding/oracle-sdb-mid-tier-routing-services
+The Mid-Tier routing (MTR) docker image can be built using the instructions in the README file. 
 
 #### Pull the latest Mid-Tier routing image
 
 ***
-`docker pull oraclesharding/oracle-sdb-mid-tier-routing-services:latest`
+`docker pull oracle/oracle-sdb-mid-tier-routing-services:latest`
 ***
 
 ### What is contained in the MTR docker image
