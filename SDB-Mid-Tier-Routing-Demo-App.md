@@ -117,7 +117,7 @@ In either case, for the Mid-Tier routing demo, we need to setup atleast 4 shards
 
 3. Download & Run the following schema file that contains schema definitions for Invoice App to work using sqlplus or sqldeveloper as sys
 
-     Invoice App Schema            
+     Invoice App Schema :  https://github.com/oracle/db-sharding/blob/master/Mid-Tier-Routing/sdb-mid-tier-routing-demo-app-backend/sql/shardTables.sql            
 
 4.  You have now setup the sharded database tables with composite sharding.
 
