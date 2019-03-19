@@ -36,13 +36,11 @@ The installation & setup deals with the following steps in that order. It is imp
 
 2.  Use the cook book for add shard or create shard depending upon whether you already have a Oracle database setup or install the Oracle database from scratch.
 
-     Add shard cook book :  https://www.oracle.com/technetwork/database/availability/sharding-adg-addshard- 
-                            cookbook-3610618.pdf
+- **Add shard cook book** :  https://www.oracle.com/technetwork/database/availability/sharding-adg-addshard-cookbook-3610618.pdf
 
-        OR
+  **OR**
 
-     Create shard cook book : https://www.oracle.com/technetwork/database/availability/sharding-adg-createshard- 
-                              cookbook-3610619.pdf 
+- **Create shard cook book** : https://www.oracle.com/technetwork/database/availability/sharding-adg-createshard-cookbook-3610619.pdf 
 
 In either case, for the Mid-Tier routing demo, we need to setup atleast 4 shards. 
 
@@ -124,9 +122,9 @@ In either case, for the Mid-Tier routing demo, we need to setup atleast 4 shards
 
 ## Installation & setup of Oracle SDB Mid-Tier routing component
 
-For installation and setup of Oracle SDB Mid-Tier routing component, please refer to SDB Mid Tier Routing Services wiki page.
+For installation and setup of Oracle SDB Mid-Tier routing component, please refer to [SDB Mid Tier Routing Services wiki page](https://github.com/oracle/db-sharding/wiki/SDB-Mid-Tier-Routing-Services) page.
 
-**Note** :  Once the SDB Mid-Tier routing component install & setup is done, please execute all the mid-tier routing demo APIs in the collection TierRoutingDemoApp-DemoAppBackendAPIs , to ensure that the swim lanes are defined and to verify that the shard catalog is setup properly. 
+**Note** :  Once the SDB Mid-Tier routing component install & setup is done, please execute all the mid-tier routing demo APIs in the collection https://documenter.getpostman.com/view/754319/RztiuWQR , to ensure that the swim lanes are defined and to verify that the shard catalog is setup properly. 
 
 ## Installation & setup of Invoice App Backend 
 
@@ -134,7 +132,7 @@ Invoice app backend is a node.js app. So install the latest npm and node.js on t
 
 There are 4 instances of the Invoice app backend created for the purpose of demonstrating application stack swimlanes. 
 
-Please follow the installation & setup instructions provided in the README .
+Please follow the installation & setup instructions provided in the [README](https://github.com/oracle/db-sharding/blob/master/Mid-Tier-Routing/sdb-mid-tier-routing-demo-app-backend/README.md) .
 
 ## Run Invoice app backend instances
 
@@ -157,7 +155,7 @@ Invoice app frontend is a react app. So install the latest npm and react.js on t
 ### Download/fork/clone
 
 1. Download/fork/clone the source of front end at : 
-2. Follow the instructions at the following README
+2. Follow the instructions at the following [README](https://github.com/oracle/db-sharding/blob/master/Mid-Tier-Routing/sdb-mid-tier-routing-demo-app-ui/README.md)
 
 ### Running the Invoice App frontend
 
@@ -181,7 +179,7 @@ Invoice app frontend is a react app. So install the latest npm and react.js on t
 
 ![Customer's vendor invoices](https://github.com/oracle/db-sharding/blob/master/static-assets/Invoice-app-customer-invoices.png)
 
-## Invoice App Sequence Diagram
+## Invoice Application Workflow
 
 
 ![Invoice App Sequence diagram](https://github.com/oracle/db-sharding/blob/master/static-assets/Invoice-App-sequence-workflow.png)
