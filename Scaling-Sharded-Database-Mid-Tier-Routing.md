@@ -2,7 +2,7 @@
 
 Mid-Tier routing services can be setup as a docker container by following the article [Sharded database mid-tier routing services](https://github.com/oracle/db-sharding/wiki/SDB-Mid-Tier-Routing-Services). 
 
-## Pre-requisite
+## Pre-requisites
 
 1. Download all the Mid-tier Routing docker stack configurations files from the following [location](https://github.com/oracle/db-sharding/tree/master/Mid-Tier-Routing/sdb-mid-tier-routing-services/src/main/docker).
 
