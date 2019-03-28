@@ -15,7 +15,7 @@ The Mid-Tier routing (MTR) docker image can be built using the instructions in t
 #### Pull the latest Mid-Tier routing image
 
 ***
-`docker pull oracle/oracle-sdb-mid-tier-routing-services:latest`
+`docker pull oracle/oracle-sdb-mid-tier-routing-services:1.0.0`
 ***
 
 ### What is contained in the MTR docker image
