@@ -15,7 +15,7 @@ The demo app, an Invoice application which uses or wants to use Oracle sharded d
 
 The demo app architecture is based on the swim lane option 1 architecture. Please refer to [Sharded Database Mid-Tier Routing](https://github.com/oracle/db-sharding/wiki) for more details for the basics of swim lane architectures.
 
-![Mid-Tier Routing Demo App Architecture](https://github.com/oracle/db-sharding/blob/master/static-assets/Invoice-App-Swim-lane-arch.png)
+![Mid-Tier Routing Demo App Architecture](https://github.com/oracle/db-sharding/blob/master/mid-tier-routing-for-sharding-apps/static-assets/Invoice-App-Swim-lane-arch.png)
 
 The architecture diagram shows the control flow of the Invoice demo app. User requests from various sources or form factors including mobile, desktop or a service makes the invoice app request along with credentials for authentication to a load balancer (not part of the demo setup. One can choose to add a load balancer like nginx or haproxy for load balancing user requests across the web server pool). The load balancer then forwards the request to a web sever which hosts the Invoice app UI.  The Invoice app UI first authenticates the request and then upon successful authentication, communicates with Oracle SDB Mid-Tier routing component to retrieve the swim lane details by passing the shard Key as part of the request. Once the swimLane details are fetched, the app UI routes the request to the appropriate pre-defined swimlane. The swimlane chosen has the application stack including the shard that contains the data, that the user requested for. The benefits of using Oracle Mid-Tier routing with Oracle shared database is described in detail in this article : https://github.com/oracle/db-sharding/wiki#advantages-of-sdb-mid-tier-routing
 
@@ -169,18 +169,17 @@ Invoice app frontend is a react app. So install the latest npm and react.js on t
 
 1. Once the npm start has completed, the Invoice app login page must be now be loaded on your default browser.
 
-![Invoice Login page](https://github.com/oracle/db-sharding/blob/master/static-assets/Invoice-app-login.png)
+![Invoice Login page](https://github.com/oracle/db-sharding/blob/master/mid-tier-routing-for-sharding-apps/static-assets/Invoice-app-login.png)
 
 2. Now enter the customer Id  & password for user name and password fields,  select individual or customer type  and hit login.
 
-![Invoice App customer login](https://github.com/oracle/db-sharding/blob/master/static-assets/Invoice-App-business-user-Login.png)
+![Invoice App customer login](https://github.com/oracle/db-sharding/blob/master/mid-tier-routing-for-sharding-apps/static-assets/Invoice-App-business-user-Login.png)
 
 3. Once the customer logs in, the customer specific data is loaded from the backend instance which is returned from the shardDetails and swimlane mid-tier routing service api calls that the Invoice app makes to the mid-tier routing component.
 
-![Customer's vendor invoices](https://github.com/oracle/db-sharding/blob/master/static-assets/Invoice-app-customer-invoices.png)
+![Customer's vendor invoices](https://github.com/oracle/db-sharding/blob/master/mid-tier-routing-for-sharding-apps/static-assets/Invoice-app-customer-invoices.png)
 
 ## Invoice Application Workflow
 
 
-![Invoice App Sequence diagram](https://github.com/oracle/db-sharding/blob/master/static-assets/Invoice-App-sequence-workflow.png)
-
+![Invoice App Sequence diagram](https://github.com/oracle/db-sharding/blob/master/mid-tier-routing-for-sharding-apps/static-assets/Invoice-App-sequence-workflow.png)
