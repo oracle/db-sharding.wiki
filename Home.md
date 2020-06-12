@@ -1,5 +1,9 @@
 # Welcome to the Oracle Sharded Database wiki
 
+## Oracle Sharded Database on OCI Marketplace
+
+- **Mid-Tier routing** : https://github.com/oracle/db-sharding/wiki/Oracle-Database-Sharding-on-OCI-Marketplace
+
 
 ## Sharded Database Mid-Tier Routing 
  
