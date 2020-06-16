@@ -177,7 +177,7 @@ Click Next.
 * After clicking Create, you will be navigated to the Stacks Job Details page. You can monitor the creation of the Oracle Database Sharding using this page.
 * Upon completion, you can now view the output pane on the left for connection information to Oracle Sharded Database.
 
-## Oracle Database Sharding orm job
+## Oracle Database Sharding Deployment job
 
 Once you click create on the review page show above, an Oracle Resource Manager (ORM) job is automatically created which starts deploying Oracle Sharded Database.
 
@@ -185,7 +185,9 @@ Once you click create on the review page show above, an Oracle Resource Manager 
        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-post-clicking-Create-ORM-job.png
       )
 
-After, about 15 minutes for deployments with Replication Factor set to 1 or 45 minutes for deployments with Replication Factor set to 2, the Oracle Sharded Database deployment would have succeeded as show below.
+### Oracle Database Sharding Deployment job status
+
+After, about 15 minutes for deployments with Replication Factor set to 1 or 45 minutes for deployments with Replication Factor set to 2, the Oracle Sharded Database deployment job would have succeeded as show below.
 
 ![Oracle Sharded Database Deployment success](
        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-stack-orm-job-success.png
@@ -194,6 +196,53 @@ After, about 15 minutes for deployments with Replication Factor set to 1 or 45 m
 ![Oracle Sharded Database Deployment orm job success details](
        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-orm-job-success-details.png
       ) 
+
+### Oracle Database Sharding Deployment job outputs
+
+![Oracle Sharded Database Deployment orm job success details](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-orm-job-outputs.png
+      )
+
+
+### Oracle Database Sharding Deployment job associated resources
+
+All resources that are provisioned for the successful deployment of Oracle Sharded Database are listed in the associated resources pane on the left menu within the job page, as shown below.
+
+![Oracle Sharded Database Deployment orm job associated resources](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-associated-resources.png
+      )
+
+
+### Navigating to a Shard Director from associated resources
+
+Shard Director which is a compute can be directly accessed by clicking on the *sd* resource link.
+
+1. Click on the shard director resource selected below.
+
+![Oracle Sharded Database Deployment orm job associated resource shard director selection](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-associated-resource-shard-director-compute.png
+      )
+2. A new tab opens up with the details of the compute on which the Shard Director runs and is as shown below 
+
+![Oracle Sharded Database Deployment orm job associated resource shard director compute details](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-associated-compute-details-for-shard-director.png
+      )
+
+### Navigating to a Shard from associated resources
+
+Shard which is a Oracle database can be directly accessed by clicking on the *sh* resource link.
+
+1. Click on the shard resource selected below.
+
+![Oracle Sharded Database Deployment orm job associated resource shard database selection](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Associated-resource-Select-shard.png
+      )
+
+2. A new tab opens up with the details of the database db system on which the Shard lives and is as shown below
+
+![Oracle Sharded Database Deployment orm job associated resource shard database details](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-dbvm.png
+      )
 
 # Managing Oracle Database Sharding created from OCI Marketplace
 
