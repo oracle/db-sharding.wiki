@@ -257,6 +257,14 @@ Shard which is a Oracle database can be directly accessed by clicking on the *sh
        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-dbvm.png
       )
 
+### Oracle Database Sharding initial random credentials
+
+The initial random credentials for Oracle Database Sharding is available in the view state which is securely stored within Oracle Resource Manager. Users are recommended to change this on their first attempt to use these initial random passwords.
+
+![Oracle Sharded Database Deployment orm job associated resource shard database details](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Default-initial-random-passwords.png
+      )
+
 # Managing Oracle Database Sharding previously created from OCI Marketplace
 
 * Click on the left hamburger navigation Menu. Choose Resource Manager under Solutions and Marketplace.
