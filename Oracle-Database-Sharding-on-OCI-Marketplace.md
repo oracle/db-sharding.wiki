@@ -177,6 +177,23 @@ Click Next.
 * After clicking Create, you will be navigated to the Stacks Job Details page. You can monitor the creation of the Oracle Database Sharding using this page.
 * Upon completion, you can now view the output pane on the left for connection information to Oracle Sharded Database.
 
+## Oracle Database Sharding orm job
+
+Once you click create on the review page show above, an Oracle Resource Manager (ORM) job is automatically created which starts deploying Oracle Sharded Database.
+
+![Oracle Sharded Database deployment job](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-post-clicking-Create-ORM-job.png
+      )
+
+After, about 15 minutes for deployments with Replication Factor set to 1 or 45 minutes for deployments with Replication Factor set to 2, the Oracle Sharded Database deployment would have succeeded as show below.
+
+![Oracle Sharded Database Deployment success](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-stack-orm-job-success.png
+      )
+
+![Oracle Sharded Database Deployment orm job success details](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-orm-job-success-details.png
+      ) 
 
 # Managing Oracle Database Sharding created from OCI Marketplace
 
