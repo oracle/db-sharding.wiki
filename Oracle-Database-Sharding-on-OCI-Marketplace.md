@@ -1,3 +1,16 @@
+- [Deploying Oracle Database Sharding on Oracle Cloud Marketplace](#deploying-oracle-database-sharding-on-oracle-cloud-marketplace)
+  * [Finding Oracle Database Sharding on Oracle Cloud (OCI) Marketplace](#finding-oracle-database-sharding-on-oracle-cloud--oci--marketplace)
+    + [Finding Oracle Database Sharding  on Public cloud marketplace](#finding-oracle-database-sharding--on-public-cloud-marketplace)
+    + [Finding Oracle Database Sharding on OCI console.](#finding-oracle-database-sharding-on-oci-console)
+  * [Fill in the required Stack information after clicking on Launch instance on the Oracle Database Sharding Marketplace product page](#fill-in-the-required-stack-information-after-clicking-on-launch-instance-on-the-oracle-database-sharding-marketplace-product-page)
+  * [Fill in the Sharding configuration details.](#fill-in-the-sharding-configuration-details)
+- [Managing Oracle Database Sharding created from OCI Marketplace](#managing-oracle-database-sharding-created-from-oci-marketplace)
+  * [Scaling Shards](#scaling-shards)
+  * [Scaling Shard Directors](#scaling-shard-directors)
+- [Terminating Oracle Database Sharding created from Oracle Cloud Marketplace](#terminating-oracle-database-sharding-created-from-oracle-cloud-marketplace)
+- [Oracle Database Sharding Resources](#oracle-database-sharding-resources)
+
+
 # Deploying Oracle Database Sharding on Oracle Cloud Marketplace
 
 ## Finding Oracle Database Sharding on Oracle Cloud (OCI) Marketplace
@@ -40,7 +53,7 @@ Oracle Database Sharding Listing
       )
 
 
-### Fill in the required Stack information after clicking on Launch instance on the Oracle Database Sharding Marketplace product page 
+## Fill in the required Stack information after clicking on Launch instance on the Oracle Database Sharding Marketplace product page 
 
 ![Oracle Database Sharding Fill in Stack Info - part 1](
         https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Fill-in-stack-Info.png
@@ -58,7 +71,7 @@ Oracle Database Sharding Listing
  
 Click Next.
 
-### Fill in the required details to configure variables. 
+## Fill in the Sharding configuration details. 
 
 **Oracle Sharded Database General Configuration**
 
@@ -160,7 +173,7 @@ Click Next.
 * Select the stack that you created from marketplace.
 * Click on Edit Stack.
 
-## **Scaling Shards**
+## Scaling Shards
 
 ![Oracle Sharded Database Edit stack select Configuration](
       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Edit-Stack-select.png
@@ -230,5 +243,3 @@ For more details on Oracle Database Sharding and usage please refer to the [Prod
 For product documentation, please refer to the [product release documentation](https://docs.oracle.com/en/database/oracle/oracle-database/19/shard/sharding-overview.html)
 
 For GDSCTL CLI commands to manage sharded database manually once deployed on OCI, please refer to the [Sharding GDSCTL CLI command reference](https://docs.oracle.com/en/database/oracle/oracle-database/19/gsmug/gdsctl-sharding-env.html)  
-
-
