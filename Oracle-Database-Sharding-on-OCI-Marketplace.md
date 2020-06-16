@@ -1,10 +1,10 @@
 - [Deploying Oracle Database Sharding on Oracle Cloud Marketplace](#deploying-oracle-database-sharding-on-oracle-cloud-marketplace)
   * [Finding Oracle Database Sharding on Oracle Cloud (OCI) Marketplace](#finding-oracle-database-sharding-on-oracle-cloud--oci--marketplace)
     + [Finding Oracle Database Sharding  on Public cloud marketplace](#finding-oracle-database-sharding--on-public-cloud-marketplace)
-    + [Finding Oracle Database Sharding on OCI console.](#finding-oracle-database-sharding-on-oci-console)
-  * [Pre-Requisites before creating an Oracle Database Sharding instance on OCI marketplace.](#pre-requisites-before-creating-an-oracle-database-sharding-instance-on-oci-marketplace)
+    + [Finding Oracle Database Sharding on OCI console](#finding-oracle-database-sharding-on-oci-console)
+  * [Pre-Requisites for creating an Oracle Database Sharding instance on OCI marketplace](#pre-requisites-for-creating-an-oracle-database-sharding-instance-on-oci-marketplace)
   * [Fill in the required Stack information](#fill-in-the-required-stack-information)
-  * [Fill in the Sharding configuration details.](#fill-in-the-sharding-configuration-details)
+  * [Fill in the Sharding configuration details](#fill-in-the-sharding-configuration-details)
   * [Oracle Database Sharding Deployment job](#oracle-database-sharding-deployment-job)
     + [Oracle Database Sharding Deployment job status](#oracle-database-sharding-deployment-job-status)
     + [Oracle Database Sharding Deployment job outputs](#oracle-database-sharding-deployment-job-outputs)
@@ -20,6 +20,7 @@
   * [Scaling Shard Directors](#scaling-shard-directors)
 - [Terminating Oracle Database Sharding created from Oracle Cloud Marketplace](#terminating-oracle-database-sharding-created-from-oracle-cloud-marketplace)
 - [Oracle Database Sharding Resources](#oracle-database-sharding-resources)
+
 
 # Deploying Oracle Database Sharding on Oracle Cloud Marketplace
 
@@ -44,7 +45,7 @@ Oracle Database Sharding can be found on the featured list right at the top of t
 2. Go directly to the following listing link at :  
 [Oracle Database Sharding Listing on Oracle Cloud Public Marketplace ](https://cloudmarketplace.oracle.com/marketplace/en_US/listing/74654105) 
 
-### Finding Oracle Database Sharding on OCI console.
+### Finding Oracle Database Sharding on OCI console
 
 1. Once you login to the OCI console, Click on the left hamburger navigation menu.
 2. Next, select OCI marketplace under solutions & marketplace section in the left navigation menu.
@@ -62,7 +63,7 @@ Oracle Database Sharding Listing
         https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Listing-page-1.png
       )
 
-## Pre-Requisites before creating an Oracle Database Sharding instance on OCI marketplace.
+## Pre-Requisites for creating an Oracle Database Sharding instance on OCI marketplace
 
 As specified in the system requirements section of the Oracle Database Sharding listing, the following pre-requisites are recommended to be checked before deploying sharded database. 
 
@@ -94,7 +95,7 @@ After clicking on Launch instance on the Oracle Database Sharding Marketplace pr
  
 Click Next.
 
-## Fill in the Sharding configuration details. 
+## Fill in the Sharding configuration details 
 
 **Oracle Sharded Database General Configuration**
 
