@@ -162,8 +162,16 @@ Click Next.
 
 ## **Scaling Shards**
 
+![Oracle Sharded Database Edit stack select Configuration](
+      https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Edit-Stack-select.png
+      )
+
 ![Oracle Sharded Database Scaling Configuration](
        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Stack-scale-both.png
+      )
+
+![Oracle Sharded Database Edit stack toggling Configuration](
+      https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-edit-stack-after-toggling.png
       )
 
 Shards can be scaled in (decreased) or out (decreased)  based on user requirements and as needed without affecting performance of queries per second(qps) or transactions per second (tps) and with zero downtime.
