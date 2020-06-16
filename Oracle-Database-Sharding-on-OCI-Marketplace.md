@@ -3,7 +3,7 @@
     + [Finding Oracle Database Sharding  on Public cloud marketplace](#finding-oracle-database-sharding--on-public-cloud-marketplace)
     + [Finding Oracle Database Sharding on OCI console.](#finding-oracle-database-sharding-on-oci-console)
   * [Pre-Requisites before creating an Oracle Database Sharding instance on OCI marketplace.](#pre-requisites-before-creating-an-oracle-database-sharding-instance-on-oci-marketplace)
-  * [Fill in the required Stack information after clicking on Launch instance on the Oracle Database Sharding Marketplace product page](#fill-in-the-required-stack-information-after-clicking-on-launch-instance-on-the-oracle-database-sharding-marketplace-product-page)
+  * [Fill in the required Stack information](#fill-in-the-required-stack-information)
   * [Fill in the Sharding configuration details.](#fill-in-the-sharding-configuration-details)
   * [Oracle Database Sharding Deployment job](#oracle-database-sharding-deployment-job)
     + [Oracle Database Sharding Deployment job status](#oracle-database-sharding-deployment-job-status)
@@ -16,6 +16,7 @@
   * [Scaling Shard Directors](#scaling-shard-directors)
 - [Terminating Oracle Database Sharding created from Oracle Cloud Marketplace](#terminating-oracle-database-sharding-created-from-oracle-cloud-marketplace)
 - [Oracle Database Sharding Resources](#oracle-database-sharding-resources)
+
 
 # Deploying Oracle Database Sharding on Oracle Cloud Marketplace
 
@@ -70,7 +71,9 @@ The resources/services to check for limits, quotas and availability in the Gover
 
 2. Compute service for Shard Directors (based on the shape that user wants to select).
 
-## Fill in the required Stack information after clicking on Launch instance on the Oracle Database Sharding Marketplace product page 
+## Fill in the required Stack information
+
+After clicking on Launch instance on the Oracle Database Sharding Marketplace product page, Fill in the required Stack information.
 
 ![Oracle Database Sharding Fill in Stack Info - part 1](
         https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Fill-in-stack-Info.png
@@ -219,7 +222,7 @@ All resources that are provisioned for the successful deployment of Oracle Shard
       )
 
 
-### Navigating to a Shard Director from associated resources
+#### Navigating to a Shard Director from associated resources
 
 Shard Director which is a compute can be directly accessed by clicking on the *sd* resource link.
 
@@ -234,7 +237,7 @@ Shard Director which is a compute can be directly accessed by clicking on the *s
        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-associated-compute-details-for-shard-director.png
       )
 
-### Navigating to a Shard from associated resources
+#### Navigating to a Shard from associated resources
 
 Shard which is a Oracle database can be directly accessed by clicking on the *sh* resource link.
 
