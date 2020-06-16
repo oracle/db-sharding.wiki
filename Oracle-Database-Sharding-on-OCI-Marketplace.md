@@ -1,5 +1,16 @@
-
 # Deploying Oracle Database Sharding on Oracle Cloud Marketplace
+
+## Finding Oracle Database Sharding on Oracle Cloud (OCI) Marketplace
+
+### Finding Oracle database on Public cloud marketplace
+
+![Oracle Database Sharding on OCI Public Marketplace](
+        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Featured-App-on-Public-Marketplace.png
+      )
+
+![Oracle Database Sharding on OCI Public Marketplace Featured Applications](
+        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/Oracle-Database-Sharding-on-OCI-Public-Marketplace-featured.png
+      )
 
 
 ### Fill in the required Stack information after clicking on Launch instance on the Oracle Database Sharding Marketplace product page 
