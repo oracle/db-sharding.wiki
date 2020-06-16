@@ -11,6 +11,7 @@
     + [Oracle Database Sharding Deployment job associated resources](#oracle-database-sharding-deployment-job-associated-resources)
       - [Navigating to a Shard Director from associated resources](#navigating-to-a-shard-director-from-associated-resources)
       - [Navigating to a Shard from associated resources](#navigating-to-a-shard-from-associated-resources)
+    + [Oracle Database Sharding initial random credentials](#oracle-database-sharding-initial-random-credentials)
 - [Managing Oracle Database Sharding previously created from OCI Marketplace](#managing-oracle-database-sharding-previously-created-from-oci-marketplace)
   * [Scaling Shards](#scaling-shards)
     + [Oracle Database Sharding edit stack apply job](#oracle-database-sharding-edit-stack-apply-job)
