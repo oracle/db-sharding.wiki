@@ -11,12 +11,15 @@
     + [Oracle Database Sharding Deployment job associated resources](#oracle-database-sharding-deployment-job-associated-resources)
       - [Navigating to a Shard Director from associated resources](#navigating-to-a-shard-director-from-associated-resources)
       - [Navigating to a Shard from associated resources](#navigating-to-a-shard-from-associated-resources)
-- [Managing Oracle Database Sharding created from OCI Marketplace](#managing-oracle-database-sharding-created-from-oci-marketplace)
+- [Managing Oracle Database Sharding previously created from OCI Marketplace](#managing-oracle-database-sharding-previously-created-from-oci-marketplace)
   * [Scaling Shards](#scaling-shards)
+    + [Oracle Database Sharding edit stack apply job](#oracle-database-sharding-edit-stack-apply-job)
+      - [Oracle Database Sharding edit stack job running](#oracle-database-sharding-edit-stack-job-running)
+      - [Oracle Database Sharding edit stack job completion](#oracle-database-sharding-edit-stack-job-completion)
+      - [Oracle Database Sharding edit stack job outputs](#oracle-database-sharding-edit-stack-job-outputs)
   * [Scaling Shard Directors](#scaling-shard-directors)
 - [Terminating Oracle Database Sharding created from Oracle Cloud Marketplace](#terminating-oracle-database-sharding-created-from-oracle-cloud-marketplace)
 - [Oracle Database Sharding Resources](#oracle-database-sharding-resources)
-
 
 # Deploying Oracle Database Sharding on Oracle Cloud Marketplace
 
@@ -253,7 +256,7 @@ Shard which is a Oracle database can be directly accessed by clicking on the *sh
        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-dbvm.png
       )
 
-# Managing Oracle Database Sharding created from OCI Marketplace
+# Managing Oracle Database Sharding previously created from OCI Marketplace
 
 * Click on the left hamburger navigation Menu. Choose Resource Manager under Solutions and Marketplace.
 * Select the stack that you created from marketplace.
@@ -290,12 +293,51 @@ Shards can be scaled in (decreased) or out (decreased)  based on user requiremen
        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Apply-after-edit-stack.png
       )
 
+### Oracle Database Sharding edit stack apply job
+
+After clicking on apply job, a confirmation dialog pops up to make sure that the user wants to indeed apply the changes to the existing sharded database deployment.
+
+![Oracle Sharded Database edit stack apply job approve dialog](
+       https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Apply-dialog-post-edit-stack.png
+      )
+
+#### Oracle Database Sharding edit stack job running
+
+![Oracle Sharded Database edit stack apply job running](
+      https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-post-apply-job-running.png
+      )
+
+#### Oracle Database Sharding edit stack job completion
+
+Depending upon the changes requested in the sharding edit stack, the apply job will make the necessary changes in the sharded database resources. Once the changes are successfully applied, the job status would be as shown below :
+
+![Oracle Sharded Database edit stack apply job completed](
+      https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Edit-stack-apply-job-completed.png
+      )
+
+The apply job details which is responsible for making the changes to the sharded database is as shown below : 
+
+![Oracle Sharded Database edit stack apply job details completed](
+      https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Edit-stack-apply-job-drill-down.png
+      )
+
+#### Oracle Database Sharding edit stack job outputs
+
+Once the edit stack apply job has completed successfully, the outputs section on the left pane of the apply job page would contain the details on how to access the sharded database as show below :
+
+![Oracle Sharded Database edit stack job outputs](
+      https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-edit-stack-job-output.png
+      )
+
 ## Scaling Shard Directors
 
 Shard directors can be scaled in (decreased) or out (decreased) based on user requirements and as needed without affecting performance and with zero downtime.
 
-The steps for scaling are the same as scaling shards as shown in the previous section. 
+The steps for scaling are the same as scaling shards as shown in the previous section. Change the shard director configuration as show below before saving changes and running an apply job to deploy the changes.
 
+![Oracle Sharded Database edit stack for shard directors](
+      https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-edit-stack-after-toggling.png
+      )
 
 # Terminating Oracle Database Sharding created from Oracle Cloud Marketplace
 
