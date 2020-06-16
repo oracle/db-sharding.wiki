@@ -2,9 +2,11 @@
 
 ## Finding Oracle Database Sharding on Oracle Cloud (OCI) Marketplace
 
-### Finding Oracle database on Public cloud marketplace
+### Finding Oracle Database Sharding  on Public cloud marketplace
 
-1. Choose IaaS and then followed by OCI.
+* Choose IaaS 
+* Choose Oracle Cloud Infrastructure
+* Select Oracle Database Sharding from the list of Featured Apps.
 
 Oracle Database Sharding can be found on the featured list right at the top of the OCI applications on Oracle public marketplace.
 
@@ -19,7 +21,34 @@ Oracle Database Sharding can be found on the featured list right at the top of t
 2. Go directly to the following listing link at :  
 [Oracle Database Sharding Listing on Oracle Cloud Public Marketplace ](https://cloudmarketplace.oracle.com/marketplace/en_US/listing/74654105) 
 
+### Finding Oracle Database Sharding on OCI console.
+
+1. Once you login to the OCI console, Click on the left hamburger navigation menu.
+2. Next, select OCI marketplace under solutions & marketplace section in the left navigation menu.
+3. Next, you should be able to immediately find Oracle Database Sharding in the Featured Apps.
+4. If you don't find Oracle Database Sharding for some reason, then search for it in the marketplace search bar.
+5. Click on the Oracle Database Sharding Tile which will bring up the listing for Oracle Database Sharding.
+
+![Oracle Database Sharding on OCI console marketplace ](
+        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/OracleDatabaseSharding-Featured-Marketplace-App-on-OCI-Console.png
+      )
+
+Oracle Database Sharding Listing
+
+![Oracle Database Sharding Listing](
+        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Listing-page-1.png
+      )
+
+
 ### Fill in the required Stack information after clicking on Launch instance on the Oracle Database Sharding Marketplace product page 
+
+![Oracle Database Sharding Fill in Stack Info - part 1](
+        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Fill-in-stack-Info.png
+      )
+
+![Oracle Database Sharding Fill in Stack Info - part 2](
+        https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/ODS-Fill-in-Stack-Info-part2.png
+      )
 
 * Name - Name of the Stack. It has a default name and provides a date time stamp. You can edit this detail, if required.
 * Description - Description that you provide while creating the Stack.
