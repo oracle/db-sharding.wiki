@@ -29,9 +29,10 @@
 
 ### Finding Oracle Database Sharding  on Public cloud marketplace
 
-* Choose IaaS 
+* Choose Products->IaaS 
 * Choose Oracle Cloud Infrastructure
 * Select Oracle Database Sharding from the list of Featured Apps.
+* If you don't find Oracle Database Sharding in the Featured Apps section for some reason, then just search for it in the products search bar.
 
 Oracle Database Sharding can be found on the featured list right at the top of the OCI applications on Oracle public marketplace.
 
@@ -51,8 +52,8 @@ Oracle Database Sharding can be found on the featured list right at the top of t
 1. Once you login to the OCI console, Click on the left hamburger navigation menu.
 2. Next, select OCI marketplace under solutions & marketplace section in the left navigation menu.
 3. Next, you should be able to immediately find Oracle Database Sharding in the Featured Apps.
-4. If you don't find Oracle Database Sharding for some reason, then search for it in the marketplace search bar.
-5. Click on the Oracle Database Sharding Tile which will bring up the listing for Oracle Database Sharding.
+4. If you don't find Oracle Database Sharding for some reason in the featured apps section, then just search for it in the marketplace search bar.
+5. Click on the Oracle Database Sharding Tile which will bring up the product listing for Oracle Database Sharding.
 
 ![Oracle Database Sharding on OCI console marketplace ](
         https://github.com/oracle/db-sharding/blob/master/database-sharding-on-oci-marketplace/static-assets/OracleDatabaseSharding-Featured-Marketplace-App-on-OCI-Console.png
